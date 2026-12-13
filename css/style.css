@@ -801,3 +801,54 @@ h1 {
     padding: 30px 24px;
   }
 }
+
+/* IIY Membership Flowchart */
+
+.membership-flow-section {
+    width: 100%;
+    padding: 40px 20px;
+    background-color: #f5efe3;
+    box-sizing: border-box;
+}
+
+.membership-flow-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.membership-flow-image {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+/* Tablet */
+@media screen and (max-width: 768px) {
+    .membership-flow-section {
+        padding: 25px 12px;
+    }
+
+    .membership-flow-image {
+        border-radius: 8px;
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 480px) {
+    .membership-flow-section {
+        padding: 15px 8px;
+    }
+
+    .membership-flow-image {
+        width: 100%;
+        height: auto;
+        border-radius: 6px;
+    }
+}
